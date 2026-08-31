@@ -2,9 +2,11 @@
 function App() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-gray-50">
-      <h1 className="text-2xl font-semibold text-gray-900">@eunbi9431/ui playground</h1>
+      <h1 className="text-2xl font-semibold text-gray-900">
+        @eunnbeejjo/ui playground
+      </h1>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
