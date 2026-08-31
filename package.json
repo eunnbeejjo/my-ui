@@ -21,6 +21,14 @@
   "publishConfig": {
     "access": "public"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eunnbeejjo/my-ui.git"
+  },
+  "homepage": "https://github.com/eunnbeejjo/my-ui#readme",
+  "bugs": {
+    "url": "https://github.com/eunnbeejjo/my-ui/issues"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build && tsc -p tsconfig.build.json",
